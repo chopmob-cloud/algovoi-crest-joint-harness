@@ -77,3 +77,11 @@ Apache 2.0.
 
 - AlgoVoi (Christopher Hopley) — joint-receipt schema, AlgoVoi compliance half, fixture coverage matrix, Python reference harness, 8-impl cross-validation matrix.
 - Crest Deployment Systems LLC (Andy Salvo) — Crest service-trust half input, joint-harness scoping ask (PR #1 follow-up comment 2026-05-26).
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the cross-language JCS conformance vector sets
+- [`algovoi-rfc9421-conformance`](https://github.com/chopmob-cloud/algovoi-rfc9421-conformance): the cross-language RFC 9421 conformance battery
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+<!-- related:end -->
