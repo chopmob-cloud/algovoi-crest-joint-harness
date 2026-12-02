@@ -81,7 +81,14 @@ Apache 2.0.
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **compliance** category — [browse the compliance category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Acompliance).
+
 - [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the cross-language JCS conformance vector sets
 - [`algovoi-rfc9421-conformance`](https://github.com/chopmob-cloud/algovoi-rfc9421-conformance): the cross-language RFC 9421 conformance battery
 - [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+- [`algovoi-audit-verifier`](https://github.com/chopmob-cloud/algovoi-audit-verifier): Standalone reference verifier for AlgoVoi selective-disclosure audit bundles
+- [`algovoi-evidence-readers`](https://github.com/chopmob-cloud/algovoi-evidence-readers): Two outside readers for Probity AI's evidence corpora
+- [`algovoi-probityai`](https://github.com/chopmob-cloud/algovoi-probityai): Offline verifier and byte-pinned conformance vectors for the refund and receipt binding case
+- [`algovoi-receipt-verifier`](https://github.com/chopmob-cloud/algovoi-receipt-verifier): Cryptographic verifier for AlgoVoi JWS compliance receipts
+- [`algovoi-ube`](https://github.com/chopmob-cloud/algovoi-ube): Independent Apache-2.0 conformance harness for NTI-1, plus a Keystone coverage map
 <!-- related:end -->
